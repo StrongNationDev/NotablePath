@@ -652,7 +652,7 @@ function initHeroRotatingText() {
 function initWhatsAppButton() {
     if (document.querySelector('.floating-whatsapp')) return;
 
-    const phoneNumber = '2348072975168';
+    const phoneNumber = '17827254019';
     const message = 'Hi NotablePath,\n\nI found your website and I\'d like to know whether my company or profile may qualify for a Wikipedia article.';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
